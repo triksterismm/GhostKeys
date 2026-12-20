@@ -9,6 +9,12 @@ A single lightweight `.asi` plugin with no extra runtime dependencies.
 - **Auto Tracker Removal** — Automatically strips vehicle trackers when you enter a car.
 - **Save Current Car** — Press **`L`** to keep the car you're in from despawning for the session (shows a small **`Current Car Saved`** / **`Current Car Unsaved`** toast).
 
+## Demo
+
+
+https://github.com/user-attachments/assets/4a566626-afd3-461b-9ad9-c8e19f1c830c
+
+
 ## Controls
 | Key | Action |
 | --- | --- |
