@@ -28,9 +28,9 @@
 //
 // Controls & UI:
 //   - Automatic mode defaults ON for unlock and tracker removal (~10 Hz vehicle entry poll).
-//   - Manual unlock/tracker hotkey defaults to J (VK 0x4A; avoids CoastlineSpeedometer K,
+//   - Manual unlock/tracker hotkey defaults to J (VK 0x4A;)
 //     larp F2/F5-F10/F12, and Kerosene F1/F3/F4/F11).
-//   - Session car pin hotkey defaults to L (VK 0x4C).
+//   - Session car pin hotkey defaults to L (VK 0x4C;).
 //   - Optional config persistence via GhostKeys.ini next to GhostKeys.asi.
 //   - Optional submenu inside vise-menu.asi ("Extensions & Custom Menus") when loaded.
 
@@ -136,7 +136,7 @@ constexpr const char* kPluginAuthor  = "Standalone";
 constexpr const char* kSubmenuId     = "ghost_keys";
 
 // Verified GTA VI 1.0.2.1 constants (cross-checked against vise_game.hpp & vise_natives.hpp)
-constexpr int32_t  kDefaultHotkeyVk      = 0x4A; // 'J' (avoids CoastlineSpeedometer 'K')
+constexpr int32_t  kDefaultHotkeyVk      = 0x4A; // 'J' 
 constexpr int32_t  kDefaultKeepHotkeyVk  = 0x4C; // 'L' (lock/save car for session)
 constexpr int32_t  kDoorLockUnlocked     = vise::game::Vehicle::kDoorLockUnlocked;
 constexpr uint32_t kTrackerSlotHash      = vise::game::Vehicle::kModSlotTracker; // 0x8C570222
