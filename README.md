@@ -1,3 +1,5 @@
+![GhostKeys v1.1.0 Cover](assets/GhostKeys-v1.1.0-Cover.png)
+
 # GhostKeys
 
 *Keyless vehicle unlock, tracker removal & multi-car session saving `VISE` mod*
